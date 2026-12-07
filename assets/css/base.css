@@ -1,11 +1,11 @@
 /* ============================================================
-     TIFFANY.DONG_VAULT_V3.2   ·   Theme: WINTER ISOLATION (moody cold)
+     TIFFANY.DONG_VAULT_V3.2   ·   Theme: SHARED CORE (frosted noir)
      ============================================================ */
-  :root, body[data-theme="winter-isolation"] {
-    --bg:#1E2733; --fg:#E8EEF4; --line:#2F3D4D; --muted:#9AA8B8; --dim:#9AA8B8;
-    --accent:#2F7CFF; --accent-aa:#1E5FD6;
-    --accent-ui:#E3214A;
-    --frame-a:#141C26; --frame-b:#101821;
+  :root, body[data-theme="shared-core"] {
+    --bg:#161B24; --fg:#DCE4F2; --line:#5A667A; --muted:#B8C7DF; --dim:#B8C7DF;
+    --accent:#38A6E8; --accent-aa:#1F5B9E;
+    --accent-ui:#C8282D;
+    --frame-a:#0B0D12; --frame-b:#161B24;
   }
   :root { --pad: clamp(14px, 2.45vw, 34px); --track: 0.15em; --track-meta: 0.08em; --type-section: clamp(13px, 1.4vw, 16px); --type-lead: clamp(18px, 2.8vw, 26px); --font: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif; --mono: "SFMono-Regular", ui-monospace, Menlo, Consolas, monospace; }
   * { margin: 0; padding: 0; box-sizing: border-box; }

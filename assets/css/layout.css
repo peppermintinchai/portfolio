@@ -35,7 +35,7 @@
     gap: clamp(32px, 6vw, 72px);
     padding: 20px var(--pad) 18px;
     border-bottom: 1px solid var(--line);
-    background: rgba(30,39,51,0.92);
+    background: rgba(22,27,36,0.92);
     backdrop-filter: blur(14px);
     -webkit-backdrop-filter: blur(14px);
   }
