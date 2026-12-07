@@ -34,10 +34,11 @@
     align-items: center;
     gap: clamp(32px, 6vw, 72px);
     padding: 20px var(--pad) 18px;
-    border-bottom: 1px solid var(--line);
-    background: rgba(22,27,36,0.92);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
+    border-bottom: none;
+    background: rgba(255,255,255,0.4);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+    box-shadow: 0 2px 20px rgba(130,155,178,0.12);
   }
   .tab {
     appearance: none;

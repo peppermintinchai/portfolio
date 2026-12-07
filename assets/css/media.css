@@ -5,9 +5,9 @@
   @media (max-width: 900px) { .grid-3 { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 760px) { .grid-2 { grid-template-columns: 1fr; } }
   @media (max-width: 560px) { .grid-3 { grid-template-columns: 1fr; } }
-  .card { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: var(--pad); display: flex; flex-direction: column; gap: 10px; transition: background .2s ease, border-color .2s ease; }
+  .card { border: none; padding: var(--pad); display: flex; flex-direction: column; gap: 10px; background: rgba(255,255,255,0.4); backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px); box-shadow: 0 12px 30px rgba(130,155,178,0.14); transition: box-shadow .2s ease; }
   @media (hover: hover) {
-    .card:hover { background: rgba(255,255,255,0.012); }
+    .card:hover { box-shadow: 0 12px 30px rgba(75,184,232,0.22); }
   }
   .grid-3 .card:nth-child(3n) { border-right: none; }
   .grid-3 > .card:last-child:nth-child(3n + 1) { border-right: none; }
