@@ -60,12 +60,12 @@
   #pane-resume .chip-sm { flex: 0 0 auto; border: 1px solid rgba(127,127,127,0.16); background: rgba(127,127,127,0.05); border-radius: 2px; padding: 4px 8px; font-size: 11px; letter-spacing: 0.05em; text-transform: uppercase; white-space: nowrap; color: var(--dim); }
   /* ---- single featured project ---- */
   .project-feature { display: grid; grid-template-columns: minmax(260px, 0.82fr) minmax(280px, 1fr); width: min(920px, calc(100% - (var(--pad) * 2))); margin: clamp(24px, 3vw, 44px) auto; border: 1px solid rgba(127,127,127,0.22); cursor: pointer; transition: border-color .2s ease, background .2s ease, transform .2s ease; }
-  .project-feature:hover { border-color: rgba(255,255,255,0.38); background: rgba(255,255,255,0.035); transform: translateY(-1px); }
+  .project-feature:hover { border-color: var(--accent-ui); background: rgba(34,184,207,0.06); transform: translateY(-1px); }
   .project-feature.static { cursor: default; }
   .project-feature.static:hover { border-color: rgba(127,127,127,0.22); background: transparent; transform: none; }
   @media (max-width: 760px) { .project-feature { grid-template-columns: 1fr; width: calc(100% - (var(--pad) * 2)); } }
   .pf-media { display: flex; align-items: center; justify-content: center; padding: clamp(16px, 2.4vw, 28px); overflow: hidden; border-right: 1px solid var(--line); background-color: var(--frame-b); background-image: linear-gradient(45deg,var(--frame-a) 0,var(--frame-a) 1px,transparent 1px); background-size: 7px 7px; background-repeat: repeat; }
-  .pf-media-solid { background: #000; }
+  .pf-media-solid { background: var(--frame-b); }
   .pf-media-video { padding: 0; background: transparent; }
   .media-feature-flush { margin-bottom: 0; }
   /* WORK: feature card reaches both content gutters */
@@ -76,7 +76,7 @@
   #pane-media .dev-line { justify-content: flex-start; }
   .frame-fill { width: 100%; }
   @media (max-width: 760px) { .pf-media { border-right: none; border-bottom: 1px solid var(--line); } }
-  .pf-img { display: block; width: min(100%, 360px); aspect-ratio: 5 / 4; object-fit: cover; object-position: center 44%; border: 1px solid rgba(127,127,127,0.24); background: #000; box-shadow: 0 16px 34px rgba(0,0,0,0.28); }
+  .pf-img { display: block; width: min(100%, 360px); aspect-ratio: 5 / 4; object-fit: cover; object-position: center 44%; border: 1px solid var(--line); background: var(--frame-b); box-shadow: 0 10px 24px rgba(16,42,86,0.12); }
   .pf-info { padding: clamp(18px, 2.4vw, 32px); display: flex; flex-direction: column; gap: 14px; justify-content: center; }
   .pf-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px 12px; min-width: 0; }
   .pf-title { font-size: clamp(17px, 2.2vw, 24px); text-transform: uppercase; letter-spacing: 0.1em; color: var(--fg); font-weight: 700; line-height: 1.15; text-wrap: balance; }
