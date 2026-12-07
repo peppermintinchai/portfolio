@@ -35,7 +35,7 @@
     gap: clamp(32px, 6vw, 72px);
     padding: 20px var(--pad) 18px;
     border-bottom: 1px solid var(--line);
-    background: rgba(0,0,0,0.92);
+    background: rgba(230,238,248,0.92);
     backdrop-filter: blur(14px);
     -webkit-backdrop-filter: blur(14px);
   }
@@ -76,7 +76,7 @@
   }
   .t-name {
     min-width: 0;
-    color: rgba(255,255,255,0.55);
+    color: var(--muted);
     font-size: clamp(11.5px,1.1vw,13px);
     font-weight: 650;
     letter-spacing: .14em;
@@ -84,10 +84,10 @@
     text-transform: uppercase;
     transition: color .2s ease;
   }
-  .tab:hover .t-idx { color: rgba(255,255,255,0.5); }
-  .tab:hover .t-name { color: rgba(255,255,255,0.9); }
+  .tab:hover .t-idx { color: var(--fg); }
+  .tab:hover .t-name { color: var(--fg); }
   .tab:active { transform: translateY(1px); }
-  .tab:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .tab:focus-visible { outline: 2px solid var(--accent-ui); outline-offset: 3px; }
   .tab.active .t-idx { color: var(--accent); }
   .tab.active .t-name { color: var(--fg); }
   .tab.active::after { transform: scaleX(1); }
