@@ -1,11 +1,11 @@
 /* ============================================================
-     TIFFANY.DONG_VAULT_V3.2   ·   Theme: BLUE ICE (frozen blue)
+     TIFFANY.DONG_VAULT_V3.2   ·   Theme: WINTER ISOLATION (moody cold)
      ============================================================ */
-  :root, body[data-theme="blue-ice"] {
-    --bg:#E6EEF8; --fg:#102A56; --line:#C5D6E8; --muted:#4A6A88; --dim:#4A6A88;
+  :root, body[data-theme="winter-isolation"] {
+    --bg:#1E2733; --fg:#E8EEF4; --line:#2F3D4D; --muted:#9AA8B8; --dim:#9AA8B8;
     --accent:#2F7CFF; --accent-aa:#1E5FD6;
-    --accent-ui:#22B8CF;
-    --frame-a:#DDE9F5; --frame-b:#D3E2F1;
+    --accent-ui:#E3214A;
+    --frame-a:#141C26; --frame-b:#101821;
   }
   :root { --pad: clamp(14px, 2.45vw, 34px); --track: 0.15em; --track-meta: 0.08em; --type-section: clamp(13px, 1.4vw, 16px); --type-lead: clamp(18px, 2.8vw, 26px); --font: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif; --mono: "SFMono-Regular", ui-monospace, Menlo, Consolas, monospace; }
   * { margin: 0; padding: 0; box-sizing: border-box; }
