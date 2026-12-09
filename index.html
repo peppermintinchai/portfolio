@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'self'; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://player.vimeo.com;" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; font-src 'self' data:; base-uri 'none'; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'self'; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://player.vimeo.com;" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <title>tiffany dong</title>
 <meta name="description" content="tiffany dong · data science, game dev, music." />
@@ -23,8 +23,20 @@
 <link rel="stylesheet" href="assets/css/media.css?v=34" />
 <link rel="stylesheet" href="assets/css/resume-projects.css?v=32" />
 <link rel="stylesheet" href="assets/css/context-proof-footer.css?v=30" />
+<link rel="stylesheet" href="assets/css/theme.css?v=1" />
+<meta name="theme-color" content="#0E1A2A" />
 </head>
-<body data-theme="frozen-glass">
+<body data-theme="winter-mist">
+
+  <div class="hud" aria-hidden="true">
+    <img class="hud-rings" src="assets/img/hud-rings.svg?v=2" alt="">
+    <div class="hud-read tl">42.35°N · 71.10°W
+TEMP  BELOW 0°C
+VIS   LOW · MIST</div>
+    <div class="hud-read tr">REC <span class="blink">●</span>
+HAZE   0.82
+SIGNAL QUIET</div>
+  </div>
 
   <main class="frame">
     <a class="skip-link" href="#archive-content">SKIP TO CONTENT</a>
@@ -113,28 +125,15 @@
             <span class="pf-link">PLAY ON ITCH.IO &rarr;</span>
           </div>
         </a>
-
-        <div class="dev-block">
-          <span class="dev-eyebrow"><span class="sl">//</span> IN DEVELOPMENT</span>
-          <div class="dev-line">
-            <span>SORCERER</span>
-            <span class="dot">&middot;</span>
-            <span>ROGUEFLAME STUDIO</span>
-            <span class="dot">&middot;</span>
-            <span>COMPOSER</span>
-          </div>
-        </div>
         <div class="module-label"><h2 class="section-title">[ 02 ] MUSIC</h2><span class="tag">PERFORMANCE&nbsp;·&nbsp;PRODUCTION</span></div>
 
         <!-- // ARCHIVE -->
         <h3 class="sub-label major"><span class="tag lead"><span class="sl">//</span> ARCHIVE</span></h3>
-        <div class="grid grid-3">
+        <div class="grid grid-3 grid-four">
           <figure class="card"><div class="cap-top"><span class="tag">DEC 5</span></div><div class="frame-16x9 black-frame placeholder-frame" data-ph="COMING SOON"></div><figcaption class="cap-bottom"><span class="title">BU CONCERT BAND</span><span class="note">TSAI PERFORMANCE CENTER</span></figcaption></figure>
           <figure class="card"><div class="cap-top"><span class="tag">FALL 2026</span></div><button type="button" class="frame-16x9 media-open-frame" data-ph="BU CONCERT BAND" aria-label="Open BU CONCERT BAND, FALL 2026, SANDERS THEATRE in viewer"><video preload="none" poster="assets/img/video-posters/bucbs-fall1.jpg" src="assets/video-h264/2026-bucbs-fall1.mp4"></video></button><figcaption class="cap-bottom"><span class="title">BU CONCERT BAND</span><span class="note">SANDERS THEATRE</span></figcaption></figure>
           <figure class="card"><div class="cap-top"><span class="tag">SPRING 2026</span></div><button type="button" class="frame-16x9 media-open-frame" data-ph="BU CONCERT BAND" aria-label="Open BU CONCERT BAND, SPRING 2026, TSAI PERFORMANCE CENTER in viewer"><video preload="none" poster="assets/img/video-posters/bucbs1.jpg" src="assets/video-h264/2026-bucbs1-full-web.mp4"></video></button><figcaption class="cap-bottom"><span class="title">BU CONCERT BAND</span><span class="note">TSAI PERFORMANCE CENTER</span></figcaption></figure>
           <figure class="card"><div class="cap-top"><span class="tag">WINTER 2024</span></div><button type="button" class="frame-16x9 media-open-frame" data-ph="NYC ALL-CITY CONCERT BAND" aria-label="Open NYC ALL-CITY CONCERT BAND in viewer"><video preload="none" poster="assets/img/video-posters/nycaccb-emperata-new.jpg" src="assets/video-h264/2024-nycaccb-featured.mp4"></video></button><figcaption class="cap-bottom"><span class="title">NYC ALL-CITY CONCERT BAND</span><span class="note">GRAND STREET CAMPUS</span></figcaption></figure>
-          <figure class="card"><div class="cap-top"><span class="tag">SPRING 2022</span></div><button type="button" class="frame-16x9 media-open-frame" data-ph="MIDWOOD SYMPHONIC BAND" aria-label="Open MIDWOOD SYMPHONIC BAND in viewer"><video preload="none" poster="assets/img/video-posters/mhssb-thumb.jpg" src="assets/video-h264/2022-mhssb.mp4"></video></button><figcaption class="cap-bottom"><span class="title">MIDWOOD SYMPHONIC BAND · BROOKLYN ARTS FESTIVAL</span><span class="note">BROOKLYN BOROUGH HALL</span></figcaption></figure>
-          <figure class="card"><div class="cap-top"><span class="tag">SPRING 2017</span></div><button type="button" class="frame-16x9 media-open-frame" data-ph="LITTLE KIDS ROCK BAND" aria-label="Open LITTLE KIDS ROCK BAND in viewer"><video preload="none" poster="assets/img/video-posters/lkr-new.jpg" src="assets/video-h264/2016-little-kids-rock.mp4"></video></button><figcaption class="cap-bottom"><span class="title">LITTLE KIDS ROCK BAND</span><span class="note">PS 169 SUNSET PARK SCHOOL</span></figcaption></figure>
         </div>
 
 
@@ -144,7 +143,7 @@
     </div><!-- /panes -->
 
     <footer>
-      <span class="tag">&copy;&nbsp;2026&nbsp;TIFFANY DONG &middot; CODE &times; SCORE</span>
+      <span class="tag">&copy;&nbsp;2026&nbsp;TIFFANY DONG</span>
       <a class="tag accent-text" href="mailto:tdong4@bu.edu">TDONG4@BU.EDU &rarr;</a>
     </footer>
 
