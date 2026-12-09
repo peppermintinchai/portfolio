@@ -295,6 +295,7 @@
               fresh.setAttribute('playsinline', '');
               utils.prepareVideo(fresh);
               fresh.addEventListener('loadeddata', markReady);
+              fresh.addEventListener('loadedmetadata', markReady);
               fresh.addEventListener('canplay', markReady);
               fresh.addEventListener('error', function () { showVideoError(fresh); });
               stage.insertBefore(fresh, status);
@@ -311,12 +312,14 @@
             video.playsInline = true;
             video.setAttribute('playsinline', '');
             video.addEventListener('loadeddata', markReady);
+            video.addEventListener('loadedmetadata', markReady);
             video.addEventListener('canplay', markReady);
             video.addEventListener('error', function () { showVideoError(video); });
             return video;
           }
           stage.appendChild(makeVideo());
           stage.appendChild(status);
+          setTimeout(function () { if (stage.dataset.state === 'loading') markReady(); }, 2500);
         } else if (sourceIframe || sourceEmbed) {
           var iframe = document.createElement('iframe');
           iframe.src = sourceEmbed || sourceIframe.getAttribute('src');
