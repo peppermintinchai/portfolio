@@ -2,7 +2,7 @@
 /* Winter night theme: navy sky, pencil-frost texture, icy accents */
 body[data-theme="winter-mist"]{--bg:#0E1A2A;--fg:#E9F1F8;--muted:#8FA4B8;--dim:#A3B5C6;--line:rgba(214,228,240,.10);--accent:#FFFFFF;--accent-aa:#9FDCFF;--accent-ui:#9FDCFF;--glow:rgba(111,184,255,.55);--frame-a:rgba(255,255,255,.2);--frame-b:#0B1320;--font:"Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;--mono:"SFMono-Regular",ui-monospace,Menlo,Consolas,monospace;color-scheme:dark;font-family:var(--font);font-weight:400;font-size:13.5px;color:var(--fg);background:radial-gradient(ellipse 55% 45% at 72% 28%,rgba(47,123,255,.18),transparent 70%),radial-gradient(ellipse 40% 35% at 10% 75%,rgba(111,184,255,.09),transparent 70%),radial-gradient(ellipse 90% 45% at 50% 112%,rgba(190,215,240,.14),transparent 70%),linear-gradient(180deg,#07101B 0%,#0D1828 40%,#152438 78%,#1F3148 100%);background-attachment:fixed}
 body[data-theme="winter-mist"]::before{background:none}
-body[data-theme="winter-mist"]::after{content:"";position:fixed;inset:-40%;z-index:3;pointer-events:none;background:url("../img/tex-frost.svg") 0 0/360px 360px,url("../img/tex-pencil.svg") 0 0/420px 420px;transform:rotate(-24deg);mix-blend-mode:screen;opacity:.09}
+body[data-theme="winter-mist"]::after{content:"";position:fixed;inset:-40%;z-index:0;pointer-events:none;background:url("../img/tex-frost.svg") 0 0/360px 360px,url("../img/tex-pencil.svg") 0 0/420px 420px;transform:rotate(-24deg);mix-blend-mode:screen;opacity:.09}
 
 /* background rings + grid */
 .hud{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
